@@ -1,0 +1,24 @@
+name: Publicar en Instagram
+on:
+  push:
+    branches: [main]
+    paths: ['ig/cola.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: instagram
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 robot/publicar_ig.py
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      - name: Registrar lo publicado
+        run: |
+          git config user.name "Diariolacorriente"
+          git config user.email "diariolacorrientetarapaca@gmail.com"
+          git add ig/publicados.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Registro de publicaciones en Instagram" && git push)
