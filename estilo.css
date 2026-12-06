@@ -31,7 +31,7 @@ h1,h2.t,h3.t{font-family:Anton, Impact, sans-serif;font-weight:400;letter-spacin
 .side .item{padding:0 0 16px;margin-bottom:16px;border-bottom:1px solid var(--line)}
 .side h3.t{font-size:28px}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;padding:26px 0}
-.card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border:1px solid var(--line)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border:1px solid var(--line)}
 .card h3.t{font-size:26px}
 .card p{font-size:16px;color:#333;margin:0}
 .afondo{background:var(--cream);color:var(--burg);margin:10px calc(50% - 50vw);padding:34px 0}
