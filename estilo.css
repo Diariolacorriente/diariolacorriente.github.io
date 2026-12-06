@@ -1,0 +1,81 @@
+
+@font-face{font-family:Anton;src:url(/fonts/anton-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Oswald;font-weight:500;src:url(/fonts/oswald-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Oswald;font-weight:700;src:url(/fonts/oswald-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Serif4;font-weight:400;src:url(/fonts/source-serif-4-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Serif4;font-weight:600;src:url(/fonts/source-serif-4-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Serif4;font-weight:700;src:url(/fonts/source-serif-4-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Serif4;font-style:italic;src:url(/fonts/source-serif-4-latin-400-italic.woff2) format("woff2")}
+:root{--red:#C8102E;--green:#157A3C;--ink:#111;--gray:#5a5a5a;--line:#ddd;--cream:#EFE6D6;--burg:#7B1E2B}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.6 Serif4, Georgia, serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;font:500 13px Oswald, Arial, sans-serif;letter-spacing:2px;padding:10px 0;color:var(--gray)}
+.mast{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:8px 0 12px;border-bottom:6px solid var(--red)}
+.logo{font:64px/0.95 Anton, Impact, sans-serif;color:var(--green)}
+.logo small{font:500 18px Oswald, sans-serif;letter-spacing:4px;color:var(--ink);margin-left:8px}
+.lema{font:italic 16px Serif4, Georgia, serif;color:var(--gray);text-align:right;max-width:280px;line-height:1.35}
+nav{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--ink);scrollbar-width:none}
+nav a{font:500 14px Oswald, sans-serif;letter-spacing:2px;text-transform:uppercase;padding:12px 12px;white-space:nowrap}
+nav a.on,nav a:hover{color:var(--red);box-shadow:inset 0 -3px var(--red)}
+.kicker{font:500 14px Oswald, sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:var(--red)}
+.kicker.af{color:var(--burg)}
+h1,h2.t,h3.t{font-family:Anton, Impact, sans-serif;font-weight:400;letter-spacing:.3px;margin:6px 0 10px;line-height:1.08}
+.meta{font:13px Oswald, sans-serif;letter-spacing:1px;color:var(--gray);text-transform:uppercase}
+/* portada */
+.lead{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;padding:26px 0;border-bottom:1px solid var(--line)}
+.lead img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.lead h2.t{font-size:52px}
+.lead p{margin:0 0 10px}
+.side .item{padding:0 0 16px;margin-bottom:16px;border-bottom:1px solid var(--line)}
+.side h3.t{font-size:28px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;padding:26px 0}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border:1px solid var(--line)}
+.card h3.t{font-size:26px}
+.card p{font-size:16px;color:#333;margin:0}
+.afondo{background:var(--cream);color:var(--burg);margin:10px calc(50% - 50vw);padding:34px 0}
+.afondo .in{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:center}
+.afondo .lbl{font:900 56px/1 Serif4, Georgia, serif;font-weight:700}
+.afondo h2{font:700 38px/1.15 Serif4, Georgia, serif;margin:10px 0}
+.afondo img{width:100%;display:block;filter:grayscale(1) sepia(.35) contrast(1.1)}
+.secthead{font:500 15px Oswald, sans-serif;letter-spacing:3px;border-top:3px solid var(--ink);padding-top:8px;margin-top:20px;text-transform:uppercase}
+/* nota */
+.art{max-width:760px;margin:0 auto;padding:30px 0 50px}
+.art h1{font-size:58px}
+.art .bajada{font-size:23px;line-height:1.45;color:#333;margin:0 0 16px}
+.byline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:22px}
+figure{margin:0 0 26px}
+figure img{width:100%;display:block}
+figcaption{font-size:14px;color:var(--gray);padding-top:6px}
+.art.afd h1{font:700 56px/1.1 Serif4, Georgia, serif;color:var(--burg)}
+.art h2{font:400 32px/1.15 Anton, Impact, sans-serif;margin:34px 0 8px}
+.art.afd h2{font:700 30px Serif4, Georgia, serif;color:var(--burg)}
+.art li{margin-bottom:8px}
+.posicion{border-left:6px solid var(--red);background:#FBF7F2;padding:18px 22px;margin:30px 0}
+.afd .posicion{border-color:var(--burg);background:var(--cream)}
+.posicion h3{font:500 15px Oswald, sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--red);margin:0 0 6px}
+.afd .posicion h3{color:var(--burg)}
+.nota-ed{font-size:15px;color:var(--gray);font-style:italic}
+.fuentes{font-size:15px;border-top:1px solid var(--ink);margin-top:30px;padding-top:10px}
+.fuentes a{color:var(--gray);text-decoration:underline}.fuentes summary{cursor:pointer;font:500 14px Oswald, sans-serif;letter-spacing:2px;text-transform:uppercase}
+.laminas{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.laminas img{height:220px;border:1px solid var(--line)}
+.tipo{display:inline-block;background:var(--ink);color:#fff;font:500 12px Oswald, sans-serif;letter-spacing:2px;padding:3px 8px;margin-left:8px;text-transform:uppercase;vertical-align:middle}
+.share{font:500 14px Oswald, sans-serif;letter-spacing:1.5px;background:var(--red);color:#fff;border:0;padding:10px 16px;cursor:pointer;text-transform:uppercase}
+/* nosotros */
+.about{max-width:760px;margin:0 auto;padding:30px 0 50px}
+.about h1{font-size:54px}
+.about h2{font:400 28px Anton, Impact, sans-serif;margin:28px 0 6px}
+footer{background:var(--ink);color:#ddd;margin-top:30px;padding:30px 0;font-size:15px}
+footer .logo{font-size:40px}
+footer a{color:#fff;text-decoration:underline}
+.banner{background:#FFF4D6;font:14px Arial, sans-serif;text-align:center;padding:6px}
+@media(max-width:820px){
+ .logo{font-size:44px}.logo small{display:block;margin:6px 0 0;font-size:15px}.lema{display:none}
+ .lead{grid-template-columns:1fr}.lead h2.t{font-size:38px}
+ .grid{grid-template-columns:1fr 1fr;gap:16px}.card h3.t{font-size:21px}.card p{display:none}
+ .afondo .in{grid-template-columns:1fr}.afondo .lbl{font-size:42px}.afondo h2{font-size:30px}
+ .art h1,.art.afd h1{font-size:38px}.art .bajada{font-size:19px}
+ body{font-size:17px}
+}
