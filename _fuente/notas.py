@@ -1,4 +1,121 @@
-NOTAS = [{'slug': 'cerro-colorado-quipisca',
+NOTAS = [{'slug': 'myrta-dubost-memoria',
+  'seccion': 'Memoria',
+  'region': 'Tarapacá',
+  'fecha': '7 de diciembre de 2026',
+  'tipo': 'Análisis',
+  'titulo': 'Myrta Dubost: lo que el duelo oficial no dice',
+  'bajada': 'Murió a los 86 años la exalcaldesa que la dictadura puso al frente de Iquique y que la derecha volvió a '
+            'sentar en el sillón municipal veinte años después. El municipio decretó duelo comunal y habló de '
+            '"servicio público". Para la memoria obrera de esta ciudad, el balance es otro.',
+  'img': 'myrta-dubost.jpg',
+  'credito': 'Myrta Dubost (1940–2026). Imagen de archivo.',
+  'cuerpo': '<p>Este lunes 7 de diciembre murió en Iquique Myrta Margot Dubost Jiménez, a los 86 años. Fue alcaldesa '
+            'de la comuna en dos periodos: entre 1986 y 1992, designada por la dictadura, y entre 2007 y 2012, primero '
+            'elegida por el Concejo Municipal como reemplazante de Jorge Soria y luego ratificada en las urnas en '
+            '2008. La Municipalidad decretó duelo comunal en reconocimiento a su "trayectoria" y a sus años de '
+            '"servicio público".</p>\n'
+            '<p>Acompañamos el dolor de su familia y de quienes la quisieron. La muerte de una persona no se celebra. '
+            'Pero la muerte de una autoridad pública abre siempre una disputa sobre la memoria, y esa disputa no es '
+            'privada: es política. Cuando una institución decreta duelo y resume seis años de alcaldía designada por '
+            'un régimen que torturó, fusiló y desapareció a trabajadores de esta misma región bajo la palabra '
+            '"trayectoria", está escribiendo historia. Y la está escribiendo desde arriba.</p>\n'
+            '<p>Este diario escribe desde abajo. Por eso, a la pregunta de qué deja Myrta Dubost, respondemos con '
+            'hechos y no con coronas.</p>\n'
+            '<h2>Alcaldesa de la dictadura</h2>\n'
+            '<p>Dubost llegó al municipio en junio de 1986 sin que nadie en Iquique votara por ella. En ese Chile no '
+            'había elecciones municipales: los alcaldes eran nombrados por el régimen de Pinochet y respondían a él. '
+            'No eran administradores neutrales. Eran la cara civil de la dictadura en cada comuna, los encargados de '
+            'que el orden impuesto con fusiles funcionara también en la oficina de partes, en la escuela y en el '
+            'consultorio.</p>\n'
+            '<p>Esos fueron los años en que se terminó de entregar la educación y la salud públicas a los municipios, '
+            'en que la ciudad se reorganizó en torno a la Zona Franca y el comercio, y en que el trabajo portuario y '
+            'minero se precarizó bajo el Plan Laboral. La municipalización no fue un trámite técnico: fue una de las '
+            'piezas del modelo que convirtió derechos en servicios focalizados, mal financiados y desiguales según el '
+            'bolsillo de cada comuna. Los alcaldes designados fueron sus ejecutores locales.</p>\n'
+            '<p>Dubost se mantuvo en el cargo después del plebiscito de 1988 y siguió siendo alcaldesa designada hasta '
+            'septiembre de 1992, cuando se realizaron las primeras elecciones municipales de la transición. Es decir, '
+            'siguió en el sillón municipal mientras, en junio de 1990, se abría la fosa de Pisagua, a pocas horas de '
+            'su oficina, y el país veía los cuerpos de los fusilados de 1973 maniatados y con los ojos vendados. No '
+            'conocemos ninguna palabra suya de aquellos días que pusiera a la alcaldía del lado de las víctimas. Si '
+            'existe, la publicaremos.</p>\n'
+            '<figure><img src="img/pisagua-la-epoca-1990.jpg" alt="Página de La Época del 5 de junio de 1990 con los '
+            'rostros de los ejecutados de Pisagua"><figcaption>La Época, 5 de junio de 1990: los ejecutados de '
+            'Pisagua. Fondo Manuel Garrido Lazo – Sergio Insunza.</figcaption></figure>\n'
+            '<p>La misma semana en que el Estado chileno condena a apenas diez años a quienes fusilaron a un obrero en '
+            'Pisagua, la institución municipal de Iquique decreta duelo por quien administró la ciudad para ese mismo '
+            'régimen. No es una coincidencia que debamos callar. Es la prueba de que la transición no rompió con la '
+            'dictadura: la absorbió, la blanqueó y la volvió "trayectoria".</p>\n'
+            '<h2>El regreso: de la crisis del sorismo a la derecha ordenada</h2>\n'
+            '<p>Veinte años después, Dubost volvió. En 2007, tras la salida de Jorge Soria del municipio por una '
+            'investigación judicial, el Concejo la eligió para encabezar la comuna. Al año siguiente ganó la elección '
+            'con el apoyo de la UDI y RN, con cerca de la mitad de los votos.</p>\n'
+            '<p>Su regreso suele contarse como una disputa entre dos estilos: el caudillismo de Soria contra la "buena '
+            'administración" de Dubost. Esa lectura esconde lo esencial. Durante la campaña de 2008, la propia prensa '
+            'nacional registró que la alcaldesa arrastraba sociedades comerciales con el clan Soria, y que derecha y '
+            'sorismo podían volver a unirse en las parlamentarias. Lo que se presentó como alternativa fue, en buena '
+            'medida, una pugna dentro del mismo bloque de poder local, entre facciones que se reparten el municipio y '
+            'comparten negocios.</p>\n'
+            '<p>Su gestión se presentó como el saneamiento de una municipalidad con un déficit de unos siete mil '
+            'millones de pesos. Hacienda la premió en 2012 por el "uso eficiente" de los recursos. Conviene preguntar '
+            'eficiente para quién. Ordenar las cuentas de un municipio pobre en un país donde las comunas dependen de '
+            'sus propios ingresos significa, casi siempre, apretar donde menos se ve: contratos precarios, honorarios, '
+            'servicios recortados, escuelas municipales con menos. La eficiencia que celebra el Ministerio de Hacienda '
+            'es la del administrador de la escasez, no la del que pelea por más recursos para los barrios.</p>\n'
+            '<p>Las obras que hoy se recuerdan son las del escaparate: un edificio consistorial, la remodelación de la '
+            'plaza Condell, parques, iluminación de playas, una imagen religiosa en Punta Gruesa. Ciudad para la '
+            'postal y el turismo. Mientras tanto, los campamentos crecían y el norte seguía siendo la caja de las '
+            'mineras.</p>\n'
+            '<h2>Transparencia para otros</h2>\n'
+            '<p>En 2009, una investigación periodística sobre declaraciones de patrimonio de alcaldes mostró que la '
+            'declaración que Dubost presentó a fines de 2008 omitía bienes y una cuenta corriente que ella misma había '
+            'declarado como concejala. En febrero de 2012, el Consejo para la Transparencia la multó con el 20% de su '
+            'remuneración mensual por no entregar los registros de asistencia de funcionarios municipales. En junio de '
+            '2011, tres concejales presentaron ante el Tribunal Electoral Regional un requerimiento en su contra por '
+            '"notable abandono de deberes", con una larga lista de cargos.</p>\n'
+            '<p>No todo requerimiento termina en sanción, y no decimos lo que no está probado. Pero el mismo año en '
+            'que el Estado premiaba su eficiencia, otro organismo del Estado la sancionaba por esconder información '
+            'pública. La transparencia del orden neoliberal es así: se exige a los de abajo y se negocia para los de '
+            'arriba.</p>\n'
+            '<p>En noviembre de 2012, tras perder la reelección frente a Soria, renunció antes de entregarle el '
+            'cargo.</p>\n'
+            '<h2>Del pinochetismo municipal a la ultraderecha</h2>\n'
+            '<p>La trayectoria de Dubost no terminó en el centro. En 2021, en plena revuelta y en pleno proceso '
+            'constituyente, volvió a la política como candidata a la Convención Constitucional por el distrito 2 de '
+            'Tarapacá en la lista del Partido Republicano, el partido que se formó para defender la Constitución de '
+            '1980 y la herencia de Pinochet.</p>\n'
+            '<p>Ese gesto cierra el círculo con una coherencia que el duelo oficial prefiere no mirar. La alcaldesa '
+            'designada de 1986 terminó del lado de quienes se opusieron a enterrar la Constitución de la dictadura. No '
+            'fue una independiente que "sirvió a la ciudad" por encima de las ideologías. Fue una cuadro civil de la '
+            'derecha chilena, leal a su proyecto de principio a fin.</p>\n'
+            '<h2>La memoria es un campo de batalla</h2>\n'
+            '<p>En Iquique, la memoria oficial tiene sus propias reglas. Se levantan monumentos a las glorias navales '
+            'y se decreta duelo por los alcaldes del régimen, mientras la Escuela Santa María sigue siendo un nombre '
+            'que incomoda y los fusilados de Pisagua esperan justicia por goteo, con condenas mínimas y décadas de '
+            'atraso.</p>\n'
+            '<p>No se trata de odio personal. Se trata de no dejar que la muerte de una autoridad sirva para lavar el '
+            'régimen al que sirvió. Cada duelo oficial que borra la palabra "dictadura" es una pequeña amnistía. Y la '
+            'clase trabajadora del norte ya ha pagado demasiado caro las amnistías.</p>\n'
+            '<p>La pregunta no es si Myrta Dubost fue amable con sus vecinos o eficiente con las planillas. La '
+            'pregunta es a qué intereses sirvió el poder que ejerció, y quién pagó la cuenta.</p>\n'
+            '<p>¿Por qué una municipalidad elegida en democracia decreta duelo por una alcaldesa designada por la '
+            'dictadura sin nombrar a la dictadura? ¿Qué concejales votaron o callaron ante ese decreto? ¿Cuándo '
+            'tendrán los fusilados de Pisagua, los obreros de la pampa y los trabajadores precarizados de esta ciudad '
+            'un duelo comunal a la altura de su historia? ¿Y hasta cuándo vamos a aceptar que la derecha escriba, '
+            'también, la memoria de Iquique?</p>\n',
+  'autor': 'Redacción La Corriente',
+  'fuentes': [('Fallece a los 86 años Myrta Dubost, ex alcaldesa de Iquique (7 dic 2026)',
+               'https://radiopaulina.cl/2026/12/07/fallece-myrta-dubost-ex-alcaldesa-de-iquique'),
+              ('Murió la exalcaldesa de Iquique Myrta Dubost (7 dic 2026)',
+               'https://elreporterodeiquique.com/murio-la-exalcaldesa-de-iquique-myrta-dubost-q-e-p-d/'),
+              ('Iquique, bajo la sombra de Soria (Elecciones Municipales 2008)',
+               'https://www.emol.com/especiales/2008/nacional/elecciones_municipales_08/ce_iquique.htm'),
+              ('El 88% de los principales alcaldes del país no ha entregado su declaración patrimonial (23 ene 2009)',
+               'https://www.ciperchile.cl/2009/01/23/el-88-de-los-principales-alcaldes-del-pais-no-ha-enviado-su-declaracion-patrimonial/'),
+              ('Concejales piden remoción de alcaldesa por "notable abandono de deberes" (8 jun 2011)',
+               'https://www.elboyaldia.cl/noticia/listado/concejales-piden-remocion-de-alcaldesa-por-notable-abandono-de-deberes'),
+              ('Myrta Dubost (Wikipedia, para fechas)', 'https://es.wikipedia.org/wiki/Myrta_Dubost_Jim%C3%A9nez')],
+  'laminas': []},
+ {'slug': 'cerro-colorado-quipisca',
   'seccion': 'Tarapacá',
   'region': 'Tarapacá',
   'fecha': '7 de diciembre de 2026',
