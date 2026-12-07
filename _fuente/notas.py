@@ -8,7 +8,7 @@ NOTAS = [{'slug': 'cerro-colorado-quipisca',
             'incumplimientos durante su cierre, entre ellos obras de riego para la comunidad de Quipisca comprometidas '
             'hace una década y nunca construidas. Al mismo tiempo, la empresa tramita un proyecto de 1.500 millones de '
             'dólares para reabrir la faena por veinte años más.',
-  'img': 'ilus-altiplano.jpg',
+  'img': 'ilus-cerro-colorado.jpg',
   'credito': 'Ilustración: La Corriente.',
   'cuerpo': '\n'
             '<p>Durante treinta años, Cerro Colorado sacó cobre de la pampa de Tarapacá a unos noventa kilómetros al '
