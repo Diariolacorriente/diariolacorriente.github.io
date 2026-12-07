@@ -8,8 +8,8 @@ NOTAS = [{'slug': 'cerro-colorado-quipisca',
             'incumplimientos durante su cierre, entre ellos obras de riego para la comunidad de Quipisca comprometidas '
             'hace una década y nunca construidas. Al mismo tiempo, la empresa tramita un proyecto de 1.500 millones de '
             'dólares para reabrir la faena por veinte años más.',
-  'img': 'ilus-cerro-colorado.jpg',
-  'credito': 'Ilustración: La Corriente.',
+  'img': 'cerro-colorado-quipisca.jpg',
+  'credito': 'Quebrada del interior de Tarapacá. Imagen de referencia.',
   'cuerpo': '\n'
             '<p>Durante treinta años, Cerro Colorado sacó cobre de la pampa de Tarapacá a unos noventa kilómetros al '
             'este de Iquique. Cuando se le acabó el agua y vencieron sus permisos, cerró. Ahora quiere volver. Pero '
@@ -44,6 +44,9 @@ NOTAS = [{'slug': 'cerro-colorado-quipisca',
             'depende de caudales mínimos. Prometer obras de riego a una comunidad y no construirlas durante una '
             'década, mientras la mina seguía operando, es una forma muy concreta de decidir que ese compromiso podía '
             'esperar.</p>\n'
+            '<figure><img src="img/cerro-colorado-quebrada.jpg" alt="Cauce de una quebrada con vegetación y mangueras '
+            'de riego"><figcaption>Cauce de quebrada en el interior de Tarapacá. Imagen de '
+            'referencia.</figcaption></figure>\n'
             '<p>La historia del agua en Cerro Colorado no empieza aquí. En 2021, el Primer Tribunal Ambiental le '
             'prohibió seguir extrayendo agua del acuífero de Lagunillas, tras una demanda por daño ambiental. Sin agua '
             'asegurada y con sus permisos vencidos, la faena entró en cierre temporal en 2023. En el camino, la mina '
@@ -55,6 +58,9 @@ NOTAS = [{'slug': 'cerro-colorado-quipisca',
             'presentó un proyecto de reapertura por 1.500 millones de dólares, que extendería la vida de la mina por '
             'veinte años con una producción de hasta 130.000 toneladas de cobre al año. Esta vez, dice la empresa, no '
             'usará fuentes naturales: se abastecería con aguas servidas tratadas de Alto Hospicio.</p>\n'
+            '<figure><img src="img/cerro-colorado-rajo.jpg" alt="Vista aérea de una mina de cobre a rajo abierto en el '
+            'desierto"><figcaption>Mina de cobre a rajo abierto en el norte de Chile. Imagen de '
+            'referencia.</figcaption></figure>\n'
             '<p>El proyecto está en evaluación ambiental desde julio. Entre septiembre y octubre, los municipios de '
             'Pozo Almonte y Alto Hospicio presentaron observaciones. Pozo Almonte pidió profundizar un efecto que el '
             'propio estudio de la empresa anticipa: que el desagüe del rajo podría afectar el caudal de la quebrada de '
