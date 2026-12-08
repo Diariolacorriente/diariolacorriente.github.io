@@ -1,4 +1,118 @@
-NOTAS = [{'slug': 'myrta-dubost-memoria',
+NOTAS = [{'slug': 'podemos-frente-amplio',
+  'seccion': 'Internacional',
+  'region': 'Internacional',
+  'fecha': '8 de diciembre de 2026',
+  'tipo': 'A fondo',
+  'titulo': 'Del asalto a los cielos a la sala de espera: la caída de Podemos y el Frente Amplio, y lo que dice de '
+            'Chile',
+  'bajada': 'En las elecciones del 29 de noviembre, Podemos quedó fuera del Congreso español y el Frente Amplio, la '
+            'coalición que gobernó junto al PSOE, pasó de 31 a 13 diputados. No es un accidente electoral: es el final '
+            'de un ciclo que nació en las plazas y terminó en los ministerios. En Chile, otro Frente Amplio recorrió '
+            'un camino parecido.',
+  'img': 'ilus-podemos-frente-amplio.jpg',
+  'credito': 'Ilustración: La Corriente.',
+  'cuerpo': '\n'
+            '<p>Hace doce años, un grupo de profesores universitarios madrileños prometió "asaltar los cielos". Venían '
+            'de las plazas ocupadas por el 15M, el movimiento de los indignados que en 2011 llenó España de asambleas '
+            'contra los recortes y contra un sistema político que, decían, no los representaba. Podemos llegó a tener '
+            'más de setenta diputados con sus aliados, entró al gobierno y llevó a sus dirigentes a ser ministros y '
+            'vicepresidentes. El domingo 29 de noviembre de 2026 obtuvo alrededor del 0,3% de los votos y ningún '
+            'escaño con su propio nombre.</p>\n'
+            '<p>Irene Montero, su candidata y exministra, no fue electa y anunció su retiro de la política. Describió '
+            'la jornada como una noche de tristeza, rabia y miedo. Los dos representantes que conserva el partido '
+            'llegaron gracias a alianzas con otras fuerzas en Cataluña y la Comunidad Valenciana, y hoy no tiene '
+            'presencia en catorce de las diecisiete comunidades autónomas.</p>\n'
+            '<p>Tampoco le fue mejor al espacio que lo desplazó. El Frente Amplio, heredero de Sumar y socio del PSOE '
+            'en el gobierno, cayó de 31 a 13 diputados. Su candidata, Ada Colau, reconoció que la izquierda no había '
+            'sido capaz de responder "con una alternativa en positivo". La derrota provocó renuncias en la dirección '
+            'de Izquierda Unida. Mientras tanto, el Partido Popular y Vox suman mayoría absoluta.</p>\n'
+            '<h2>Un ciclo que termina</h2>\n'
+            '<p>Sería cómodo explicar la debacle por errores de campaña, por peleas internas o por la falta de un '
+            'liderazgo carismático. Todo eso existió. Pero la pregunta de fondo es otra: ¿cómo un movimiento que nació '
+            'contra el régimen político terminó siendo parte de él, y por qué sus votantes lo abandonaron justo cuando '
+            'la derecha se fortalecía?</p>\n'
+            '<p>La respuesta está en el camino recorrido. Podemos nació canalizando la rabia de las plazas hacia las '
+            'urnas. Fue, desde el comienzo, un proyecto electoral: su apuesta era que bastaba con ganar elecciones '
+            'para cambiar las cosas. En 2020 entró al gobierno como socio menor del PSOE, el mismo partido que había '
+            'aplicado buena parte de los recortes contra los que se levantaron los indignados. Desde los ministerios '
+            'impulsó algunas reformas, pero aceptó los límites del presupuesto, de la Unión Europea y de la OTAN. '
+            'Cuando el gobierno aumentó el gasto militar o reprimió protestas, sus ministros siguieron sentados en la '
+            'mesa.</p>\n'
+            '<p>Con el tiempo, el partido de las plazas se convirtió en un partido de cargos. Luego vino la '
+            'fragmentación: Sumar desplazó a Podemos en 2023 con la misma promesa en un tono más moderado, y el Frente '
+            'Amplio sucedió a Sumar este año. Cambiaban los nombres y los liderazgos, pero no la estrategia: gobernar '
+            'con el PSOE, administrar lo existente y pedir el voto para frenar a la derecha. Esa estrategia es la que '
+            'se agotó el 29 de noviembre.</p>\n'
+            '<h2>El otro Frente Amplio</h2>\n'
+            '<p>En Chile la historia tiene nombres distintos pero un argumento conocido. El Frente Amplio chileno '
+            'nació de las movilizaciones estudiantiles de 2011, el mismo año de los indignados españoles. Sus '
+            'dirigentes venían de las federaciones universitarias y prometían terminar con el modelo heredado de la '
+            'dictadura. En 2021, tras la revuelta de 2019, Gabriel Boric llegó a La Moneda.</p>\n'
+            '<p>El gobierno del Frente Amplio no gobernó solo: se apoyó en el Socialismo Democrático, los partidos de '
+            'la antigua Concertación que habían administrado el modelo durante treinta años. Desde ahí fue cediendo. '
+            'Apoyó leyes de seguridad que fortalecieron la represión, como la ley Naín-Retamal de 2023, y llevó '
+            'adelante una agenda de orden que poco se diferenciaba de la que hoy aplica la derecha. Las grandes '
+            'promesas, como terminar con las AFP o condonar el CAE, quedaron en el camino.</p>\n'
+            '<p>En las elecciones parlamentarias de noviembre de 2025, el Frente Amplio siguió siendo la bancada más '
+            'grande de la izquierda, pero perdió diputados: pasó de 19 a 17. El Partido Republicano de José Antonio '
+            'Kast saltó de 15 a 42. Un mes después, Kast ganó la presidencia. La derrota no fue tan drástica como la '
+            'de Podemos, pero apunta en la misma dirección.</p>\n'
+            '<h2>Oposición "responsable"</h2>\n'
+            '<p>Lo que vino después de la derrota también se parece. Uno de los parlamentarios del Frente Amplio '
+            'definió el nuevo rol del partido como una oposición "propositiva y responsable", centrada en el diálogo. '
+            'El expresidente Boric optó por replegarse y dar espacio al nuevo gobierno. El partido se reunió en un '
+            'congreso ideológico, se declaró socialista y cambió de presidenta. En las reuniones preparatorias, según '
+            'la prensa, las bases reprocharon a sus dirigentes haberse distanciado de los movimientos sociales '
+            'mientras eran gobierno.</p>\n'
+            '<p>Es un reproche que vale la pena tomar en serio. El progresismo chileno llegó al gobierno empujado por '
+            'la calle y, una vez ahí, le pidió a la calle que esperara. Ahora que está en la oposición, promete '
+            '"diálogo" con un gobierno que despide funcionarios, sube los combustibles y recorta el presupuesto. La '
+            'pregunta es qué tipo de oposición puede hacer un partido que ya gobernó con las mismas reglas que hoy usa '
+            'la derecha.</p>\n'
+            '<h2>Lo que la derrota no enseña</h2>\n'
+            '<p>Tras cada caída, el progresismo ofrece la misma lectura: perdimos por no hablar de seguridad, por no '
+            'conectar con la gente, por pelear entre nosotros. En España ya se escucha que el PSOE debe disputarle el '
+            'orden a la derecha. En Chile, que la izquierda debe ser más "responsable". La conclusión es siempre '
+            'moverse un poco más hacia el centro, justo hacia el terreno donde la derecha es más fuerte.</p>\n'
+            '<p>La experiencia de Podemos y del Frente Amplio sugiere lo contrario. No perdieron por ser demasiado '
+            'radicales, sino por dejar de serlo: por convertir la energía de las plazas y de las calles en cargos, '
+            'ministerios y pactos con los partidos que decían combatir. Cuando la izquierda gobierna para administrar '
+            'la crisis, quienes la sufren dejan de ver diferencia entre unos y otros. Y en ese vacío crece una '
+            'ultraderecha que sí promete cambiarlo todo, aunque sea para peor.</p>\n'
+            '<p>Esa es también una lección para el norte. Cada vez que el descontento se canaliza hacia la próxima '
+            'elección y hacia la promesa de un gobierno amigo, la organización de los trabajadores se debilita. Las '
+            'huelgas, los paros y las asambleas que hemos visto en Tarapacá este año, en ZOFRI, en los colegios o en '
+            'el sector público, no necesitan un nuevo partido que los represente desde un ministerio. Necesitan fuerza '
+            'propia.</p>\n'
+            '<p>¿Cuántas veces más habrá que ver a una generación que salió a las calles terminar administrando lo que '
+            'quería cambiar? ¿Y qué tendría que ser distinto para que la próxima vez la energía de la calle no '
+            'termine, otra vez, en la sala de espera de un ministerio?</p>\n',
+  'fuentes': [('Debacle de la izquierda radical española: Frente Amplio pierde escaños y Podemos desaparece del '
+               'Congreso',
+               'https://emol.com/noticias/Internacional/2026/11/30/1218585/elecciones-espana-podemos-frente-amplio.html'),
+              ('Resultados de Podemos en las elecciones del 29N',
+               'https://www.articulo14.es/que-ha-pasado-con-irene-montero-estos-son-los-resultados-de-podemos-en-las-elecciones-del-29n/'),
+              ('Resultados oficiales por candidatura, 29N',
+               'https://www.democrata.es/en/general-elections-spain/what-happens-now-with-podemos-montero-leaves-it-and-the-focus-now-points-to-belarra/'),
+              ('El Frente Amplio pasa de 31 a 13 diputados',
+               'https://www.elperiodicodeceuta.es/el-frente-amplio-sufre-un-duro-reves-electoral-con-solo-13-diputados/'),
+              ('El fracaso de Frente Amplio abre una crisis en IU con la dimisión de Sira Rego',
+               'https://www.diariocritico.com/nacional/fracaso-electoral-frente-amplio-crisis-iu'),
+              ('Chile 2025: el Frente Amplio pasó de 19 a 17 diputados',
+               'https://alertas-v3.directoriolegislativo.org/4bd4f8a9-f058-4444-9cd3-75a6c7630b8e@Informe%20Poselectoral%20-%20Chile%20-%20Noviembre%202025.pdf'),
+              ('Republicanos pasan de 15 a 42 diputados',
+               'https://www.iprofesional.com/politica/442027-unidad-por-chile-arrasa-en-las-legislativas-y-potencia-la-candidatura-de-jara'),
+              ('Ibáñez: oposición propositiva y responsable',
+               'https://www.cnnchile.com/pais/ibanez-oposicion-constructiva-responsable-frente-amplio/'),
+              ('El repliegue de Boric y su núcleo',
+               'https://www.theclinic.cl/2026/03/25/por-que-boric-y-su-principal-nucleo-decidio-replegarse-en-medio-de-la-arremetida-del-gobierno-de-kast-contra-la-administracion-anterior/'),
+              ('El incómodo debate que se tomó el Frente Amplio',
+               'https://www.latercera.com/politica/noticia/el-incomodo-debate-que-se-tomo-el-frente-amplio/'),
+              ('Gael Yeomans asume el Frente Amplio',
+               'https://www.elclarin.cl/2026/08/17/gael-yeomans-frente-amplio-boric-giro-izquierda/')],
+  'autor': 'Redacción La Corriente',
+  'laminas': []},
+ {'slug': 'myrta-dubost-memoria',
   'seccion': 'Memoria',
   'region': 'Tarapacá',
   'fecha': '7 de diciembre de 2026',
