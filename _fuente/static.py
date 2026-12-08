@@ -8,7 +8,7 @@ src=open('build.py').read()
 css=re.search(r'<style>(.*?)</style>', src, re.S).group(1).replace('{{','{').replace('}}','}')
 css=css.replace('url(fonts/','url(/fonts/')
 open(OUT+'/estilo.css','w').write(css)
-SECC=['Tarapacá','Trabajo','Educación','Feminismo','Política','Memoria','Internacional','A fondo','Opinión']
+SECC=['Tarapacá','Trabajo','Educación','Feminismo','Política','Debate','Memoria','Internacional','A fondo','Opinión']
 def slug(s): return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()).strip('-')
 E=html.escape
 def page(title, desc, body, cur, path, img=None):

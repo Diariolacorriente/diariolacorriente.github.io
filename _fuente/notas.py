@@ -1,5 +1,5 @@
 NOTAS = [{'slug': 'podemos-frente-amplio',
-  'seccion': 'Internacional',
+  'seccion': 'Debate',
   'region': 'Internacional',
   'fecha': '8 de diciembre de 2026',
   'tipo': 'A fondo',
