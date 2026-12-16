@@ -1,4 +1,187 @@
-NOTAS = [{'slug': 'podemos-frente-amplio',
+NOTAS = [{'slug': 'santa-maria-negacionismo',
+  'seccion': 'Memoria',
+  'region': 'Tarapacá',
+  'fecha': '15 de diciembre de 2026',
+  'tipo': 'Análisis',
+  'titulo': 'Santa María no fue un enfrentamiento: el negacionismo llega a Iquique',
+  'bajada': 'Un libro lanzado en Iquique llama "enfrentamiento armado" a la matanza de la Escuela Santa María y '
+            'describe la huelga de 1907 como una "insurrección obrera de carácter marxista". No es una nueva '
+            'investigación: es la versión del general que dio la orden de disparar, reciclada a pocos días de '
+            'cumplirse 119 años. Tiene un nombre: negacionismo.',
+  'img': 'huelguistas-calle-1907.jpg',
+  'credito': 'Columnas de trabajadores en las calles de Iquique, diciembre de 1907. Fotografía de archivo.',
+  'cuerpo': '<p>A pocos días de un nuevo 21 de diciembre, en Iquique circula un libro que pretende corregir la '
+            'historia de la ciudad. Se titula <em>21 de diciembre de 1907: Enfrentamiento armado en la Escuela Domingo '
+            'Santa María</em>. Su autor, el escritor iquiqueño Alejandro Aguirre San Martín, lo anunció en redes '
+            'sociales como una "investigación científica" que busca esclarecer una historia que, según él, "ha sido '
+            'tergiversada y muchas veces manipulada". La descripción del libro en su sitio de venta es más explícita: '
+            'promete desmitificar los "conceptos erróneos" que habrían impulsado "sectores políticos que fomentan la '
+            'lucha de clases". En un video, el autor va más lejos y define la huelga de 1907 como una "insurrección '
+            'obrera de carácter marxista".</p>\n'
+            '<p>La presentación estaba anunciada para el sábado 12 de diciembre en la Casa de la Cultura. La '
+            'corporación municipal que administra el recinto sostiene que la solicitud llegó fuera de plazo; el autor '
+            'dice que la actividad ya estaba confirmada y habla de censura. Esa disputa administrativa ha ocupado casi '
+            'todo el espacio. Lo que casi nadie ha discutido es lo esencial: qué dice el libro sobre los obreros '
+            'asesinados en 1907, y a quién le sirve decirlo hoy, y sobre todo, qué legitima.</p>\n'
+            '<p>Este diario no se va a esconder detrás de un trámite. Llamar "enfrentamiento" a la matanza de la '
+            'Escuela Santa María es negacionismo. Y hay que decirlo con todas sus letras.</p>\n'
+            '<h2>Lo que pasó el 21 de diciembre de 1907</h2>\n'
+            '<p>En diciembre de 1907, miles de trabajadores del salitre bajaron de la pampa a Iquique. Fue una de las '
+            'huelgas más grandes de la historia del país: las estimaciones van de 15 mil huelguistas en toda la '
+            'provincia a 23 mil solo en Iquique, y la producción salitrera quedó casi completamente paralizada. Venían '
+            'de las oficinas del cantón de San Antonio y de otros cantones, muchos con sus mujeres y sus hijos, para '
+            'exigir mejoras salariales y laborales a las autoridades y a los empresarios salitreros, en buena parte '
+            'británicos. Se instalaron en la Plaza Manuel Montt y en la Escuela Domingo Santa María, donde '
+            'permanecieron cerca de una semana esperando respuesta.</p>\n'
+            '<p>La respuesta llegó por mar. El gobierno de Pedro Montt envió tropas y al general Roberto Silva Renard '
+            'junto al intendente Carlos Eastman. El 20 de diciembre ya había habido muertos y heridos: tropas '
+            'dispararon contra huelguistas en la oficina Buenaventura. Esa noche, el intendente restringió la '
+            'circulación y las reuniones en la ciudad.</p>\n'
+            '<p>El 21 de diciembre, la autoridad exigió que los trabajadores abandonaran la escuela y salieran de la '
+            'ciudad. Silva Renard advirtió que dispararía contra quienes no se retiraran. Unos doscientos obedecieron. '
+            'Los demás se quedaron. Frente a la escuela había dos ametralladoras del crucero Esmeralda apuntando a la '
+            'azotea donde estaba la dirigencia del movimiento. Según el propio parte del general, primero hubo '
+            'descargas de fusilería y después fuego de ametralladora durante unos treinta segundos.</p>\n'
+            '<p>Nadie sabe con exactitud cuántos murieron, y esa incertidumbre también es parte del crimen. Testigos '
+            'de la época hablan de más de doscientos cuerpos en la plaza; entre doscientos y cuatrocientos heridos '
+            'llegaron a los hospitales, y más de noventa de ellos murieron esa misma noche. Las estimaciones de la '
+            'historiografía obrera elevan la cifra a miles. Los sobrevivientes fueron devueltos a las oficinas o '
+            'embarcados hacia Valparaíso. Ningún responsable fue juzgado. Cien años después, en 2007, se exhumaron en '
+            'Iquique restos atribuidos a unas 820 presuntas víctimas.</p>\n'
+            '<h2>"Enfrentamiento": la palabra del victimario</h2>\n'
+            '<p>La tesis del "enfrentamiento" no es nueva ni es el resultado de una investigación reciente. Es la '
+            'versión que construyó el propio Silva Renard. En su parte oficial, el general afirmó que desde la '
+            'multitud salieron disparos de revólver y de al menos un rifle, que hirieron a algunos soldados y '
+            'marineros. Esa fue la justificación del Estado en 1907, y es la misma que utilizan los sectores '
+            'conservadores, la derecha y quienes defienden al empresariado para justificar la violencia de Estado '
+            'contra los trabajadores. Y ya entonces no convenció a nadie que no quisiera ser convencido.</p>\n'
+            '<p>El 27 de diciembre de 1907, en la Cámara de Diputados, el diputado Bonifacio Veas leyó ese mismo parte '
+            'y concluyó que la conducta de la fuerza pública no estaba justificada: según el propio documento oficial, '
+            'lo que había desencadenado el ataque eran los gritos de la multitud y el agitar de sus banderas. Más de '
+            'un siglo después, el historiador Sergio Grez revisó los dos partes del general y constató que ninguno '
+            'describe un acto ofensivo de los huelguistas antes del ataque. La amenaza que se les atribuía era '
+            'potencial, no real. Grez lo llamó por su nombre: una acción de guerra preventiva contra un enemigo '
+            'interno, decidida y planificada, no un arranque de pánico.</p>\n'
+            '<p>Un enfrentamiento supone dos fuerzas armadas que se enfrentan. Las fotografías de esos días, incluida '
+            'la que reproduce el propio afiche del libro, muestran columnas de hombres con sombrero y sin armas a la '
+            'vista. En la Escuela Santa María había, de un lado, un ejército con fusiles y ametralladoras navales; del '
+            'otro, miles de familias obreras desarmadas o, en el mejor de los casos para la tesis del general, algunos '
+            'revólveres. Llamar a eso "enfrentamiento" no es una interpretación más. Es repetir, palabra por palabra, '
+            'la coartada de quien dio la orden de disparar.</p>\n'
+            '<p>Eso es exactamente el negacionismo: no la duda honesta sobre una cifra o un detalle, sino la operación '
+            'de reescribir un crimen de Estado para quitarle su carácter de crimen. No niega que hubo muertos. Niega '
+            'que fueran víctimas. Los convierte en combatientes y, por lo tanto, en responsables de su propia '
+            'muerte.</p>\n'
+            '<h2>El método: escribir la historia desde una fuente con sesgos</h2>\n'
+            '<p>El libro se presenta como una "investigación científica". Conviene tomarle la palabra y examinarlo con '
+            'las reglas de la ciencia histórica. Su autor no es historiador. Viene de la escritura patriótica y '
+            'militar: poemas y cuentos sobre la Guerra del Pacífico, columnas sobre Prat y sobre los campos de batalla '
+            'de Tarapacá. Desde ese lugar mira 1907, y se nota. El libro razona como razona un abogado defensor. Su '
+            'fuente de autoridad son los informes militares de la época, empezando por el parte de Silva Renard, que '
+            'el texto trata como prueba de lo ocurrido. Ahí está el error de método, y no es un error menor.</p>\n'
+            '<p>La primera regla del oficio de historiador es la crítica de fuentes: preguntarse quién produjo un '
+            'documento, para qué y ante quién. Marc Bloch lo enseñó hace más de ochenta años: un documento escrito '
+            'para convencer es, ante todo, un testimonio de lo que su autor quería hacer creer. El parte de un general '
+            'que acaba de ordenar disparar ametralladoras contra una multitud no es una ventana neutral a los hechos. '
+            'Es la defensa del acusado, redactada por el acusado y dirigida a sus superiores y al Congreso que debía '
+            'juzgarlo. Sirve para estudiar cómo el Estado justificó la masacre. No sirve para probar que no la '
+            'hubo.</p>\n'
+            '<p>La segunda regla es contrastar. Una investigación seria no elige el documento que confirma su '
+            'hipótesis y descarta el resto: lo pone frente a fuentes independientes. Y sobre Santa María esas fuentes '
+            'existen y están publicadas hace décadas: los testimonios de los sobrevivientes y de los dirigentes de la '
+            'huelga, el relato del médico Nicolás Palacios, los informes de los cónsules británico y norteamericano, '
+            'la prensa obrera, los debates de la Cámara de Diputados. Privilegiar la versión del Ejército por sobre '
+            'todas ellas tiene un nombre en cualquier manual de metodología: sesgo de selección.</p>\n'
+            '<p>El historiador Michel-Rolph Trouillot mostró que el poder no solo decide qué pasa, sino también qué '
+            'queda registrado, qué se archiva y qué se calla. En 1907, los que escribían partes oficiales eran los '
+            'mismos que disparaban; los obreros muertos no dejaron informes. Un método que confunde el archivo del '
+            'Estado con la verdad no corrige ese silencio: lo vuelve a producir. Lo que el libro presenta como '
+            'objetividad es la mirada de una sola de las partes, la que tenía las armas y el papel timbrado.</p>\n'
+            '<p>Carlo Ginzburg dedicó un libro entero a la diferencia entre el juez y el historiador. Ambos trabajan '
+            'con pruebas, pero no hacen lo mismo. El abogado busca absolver o condenar dentro de un expediente, y le '
+            'basta con sembrar una duda razonable a favor de su cliente. El historiador debe reconstruir un proceso '
+            'social completo con todas las fuentes disponibles. Cuando se escribe historia con la lógica del juicio, '
+            'el resultado es previsible: la falta de una cifra exacta de muertos se convierte en duda sobre la masacre '
+            'misma, y la carga de la prueba se traslada a las víctimas. Es una defensa del general, no una '
+            'investigación sobre 1907.</p>\n'
+            '<p>Incluso en su propio terreno, el argumento no resiste. Ningún principio jurídico, ni de 1907 ni de '
+            'hoy, justifica responder con fuego de ametralladora a una multitud que no quiere desalojar un edificio. '
+            'La proporcionalidad en el uso de la fuerza no es una invención de la izquierda: es el criterio que ya en '
+            '1907 se invocó en el Congreso para condenar lo ocurrido. Que un libro que se dice riguroso lo omita no es '
+            'un descuido técnico.</p>\n'
+            '<p>Y hay algo más. Una investigación científica no parte de la conclusión. Este libro sí: antes de '
+            'mostrar una sola fuente, ya anuncia que viene a desmentir a quienes "fomentan la lucha de clases" y a una '
+            'huelga que califica de "marxista". Eso no es metodología; es una tesis política que busca documentos para '
+            'sostenerse. El autor está en su derecho de defenderla. Pero no puede presentarla como ciencia. Lo que '
+            'hace es usar la palabra "ciencia" para devolverle autoridad a la versión de los vencedores, la misma '
+            'épica militar que recorre el resto de su obra, ahora aplicada contra los trabajadores de la pampa. Es el '
+            'papel que siempre han cumplido los intelectuales del orden: traducir la violencia de las clases '
+            'dominantes al lenguaje respetable del derecho y de la objetividad.</p>\n'
+            '<h2>La lucha de clases no la inventó nadie: la impusieron a balazos</h2>\n'
+            '<p>El libro dice combatir a quienes "fomentan la lucha de clases". Pero la lucha de clases no fue un '
+            'invento de los historiadores ni de los partidos obreros. En 1907 se libraba todos los días en la pampa: '
+            'en el pago con fichas que solo valían en la pulpería de la empresa, en las jornadas sin límite, en los '
+            'salarios que perdían valor con cada baja del cambio, en las faenas donde un obrero podía morir sin que '
+            'nadie respondiera. Y el 21 de diciembre se libró con ametralladoras. Fue el Estado, al servicio de los '
+            'dueños del salitre, el que decidió resolver una huelga con fuego de guerra.</p>\n'
+            '<figure><img src="img/pampinos-coloreada.jpg" alt="Trabajadores del salitre con palas en una oficina de '
+            'la pampa"><figcaption>Trabajadores del salitre a comienzos del siglo XX. Fotografía de archivo, coloreada '
+            'digitalmente.</figcaption></figure>\n'
+            '<p>Llamar "insurrección marxista" a una huelga de trabajadores que pedían mejores condiciones es otra '
+            'forma de justificar la masacre. Es el mismo argumento que la dictadura usó en 1973: si los muertos eran '
+            '"marxistas", entonces su muerte era una necesidad del orden. Lo vimos hace apenas unos días, cuando la '
+            'justicia condenó al mínimo legal a quienes votaron el fusilamiento de Germán Palominos en Pisagua, y '
+            'cuando el municipio de Iquique despidió con duelo oficial a una alcaldesa designada por la dictadura sin '
+            'nombrar a la dictadura. El negacionismo de 1907 y el de 1973 tienen la misma raíz: borrar a los '
+            'trabajadores como víctimas del poder para que el poder no tenga que rendir cuentas.</p>\n'
+            '<p>No es casual que estas versiones reaparezcan ahora. En un país donde la ultraderecha gobierna, recorta '
+            'y endurece la represión contra quienes protestan, reescribir las masacres obreras del pasado prepara el '
+            'terreno para justificar las del futuro. Quien convence a una ciudad de que en Santa María hubo un '
+            '"enfrentamiento" está diciendo, también, que una huelga puede ser tratada como una guerra.</p>\n'
+            '<h2>¿Censura? No: memoria organizada</h2>\n'
+            '<p>El autor y su editorial han presentado la suspensión de la actividad como "censura cultural". No '
+            'compartimos que una corporación municipal decida, con trámites y correos, qué libros se presentan y '
+            'cuáles no: esas mismas herramientas administrativas son las que, con otro gobierno de turno, se usan '
+            'contra las organizaciones obreras, contra los estudiantes y contra la prensa crítica. La memoria de Santa '
+            'María no necesita que un funcionario la proteja.</p>\n'
+            '<p>Lo que necesita es ser defendida por quienes la heredaron: los trabajadores, los sindicatos, los '
+            'estudiantes, las organizaciones de la ciudad. El negacionismo no se derrota con una prohibición, sino con '
+            'historia, con documentos y con calle. Se derrota cada 21 de diciembre, cuando Iquique vuelve a la Escuela '
+            'Santa María a recordar que ahí el Estado asesinó a los obreros del salitre y a sus familias.</p>\n'
+            '<p>Este año se cumplen 119 años. La mejor respuesta a quienes quieren convertir a las víctimas en '
+            'culpables es llenar ese día de memoria y de organización.</p>\n'
+            '<p>¿Vamos a dejar que la historia de la pampa la reescriban quienes repiten el parte del general que dio '
+            'la orden de disparar? ¿Qué harán este 21 de diciembre los sindicatos, las universidades y las '
+            'organizaciones de Iquique frente a este intento de borrar la masacre? ¿Y cuántas veces más tendrán que '
+            'morir, en la memoria, los obreros que ya murieron en 1907?</p>\n',
+  'autor': 'Redacción La Corriente',
+  'fuentes': [('Eduardo Devés, Los que van a morir te saludan. Historia de una masacre: Escuela Santa María de '
+               'Iquique, 1907. LOM Ediciones',
+               ''),
+              ('Sergio Grez Toso, "La guerra preventiva: Escuela Santa María de Iquique. Las razones del poder". '
+               'Memoria Chilena',
+               'https://www.memoriachilena.gob.cl/602/articles-122750_recurso_2.pdf'),
+              ('Pedro Bravo Elizondo, Santa María de Iquique 1907: documentos para su historia. Ediciones del Litoral, '
+               '1993',
+               ''),
+              ('Marc Bloch, Apología para la historia o el oficio de historiador. Fondo de Cultura Económica', ''),
+              ('Carlo Ginzburg, El juez y el historiador. Acotaciones al margen del caso Sofri. Anaya & Mario Muchnik, '
+               '1993',
+               ''),
+              ('Michel-Rolph Trouillot, Silencing the Past: Power and the Production of History. Beacon Press, 1995',
+               ''),
+              ('Memoria Chilena, "Masacre de la Escuela Santa María de Iquique"',
+               'https://www.memoriachilena.gob.cl/602/w3-article-3604.html'),
+              ('Cámara de Diputados, actas de las sesiones del 27 y 30 de diciembre de 1907',
+               ''),
+              ('Publicación del autor en redes sociales anunciando la presentación (1 de diciembre de 2026)', '')],
+  'laminas': ['santa-maria-negacionismo-ig-1.jpg',
+              'santa-maria-negacionismo-ig-2.jpg',
+              'santa-maria-negacionismo-ig-3.jpg',
+              'santa-maria-negacionismo-ig-4.jpg',
+              'santa-maria-negacionismo-ig-5.jpg',
+              'santa-maria-negacionismo-ig-6.jpg']},
+ {'slug': 'podemos-frente-amplio',
   'seccion': 'Debate',
   'region': 'Internacional',
   'fecha': '8 de diciembre de 2026',
