@@ -1,4 +1,210 @@
-NOTAS = [{'slug': 'unap-persecucion-politica',
+NOTAS = [{'slug': 'santa-maria-119',
+  'seccion': 'Memoria',
+  'region': 'Tarapacá',
+  'fecha': '21 de diciembre de 2026',
+  'tipo': 'Especial',
+  'titulo': 'Escuela Santa María, 119 años: la masacre que nos enseñó qué es el Estado',
+  'bajada': 'Hace 119 años, el Ejército y la Marina dispararon con fusiles y ametralladoras contra obreros del salitre '
+            'y sus familias en una escuela de Iquique. No fue un exceso ni un error de mando. Fue el Estado haciendo '
+            'lo que hace cuando la clase trabajadora pone en duda quién manda en la pampa. Esta es nuestra lectura, '
+            'sin neutralidad y desde el marxismo revolucionario.',
+  'img': 'santa-maria-1907-banderas.jpg',
+  'credito': 'Columnas de huelguistas con banderas en las calles de Iquique, diciembre de 1907. Fotografía de archivo.',
+  'cuerpo': '<p>El 21 de diciembre de 1907, a las 15:45, el general Roberto Silva Renard ordenó abrir fuego contra la '
+            'Escuela Domingo Santa María de Iquique. En la azotea estaba el comité de huelga. En el patio y en la '
+            'plaza Montt esperaban miles de trabajadores de las oficinas salitreras, junto a mujeres y sus hijos. '
+            'Esperaban respuesta a un petitorio entregado cinco días antes. La respuesta llegó en descargas de '
+            'fusilería y de ametralladoras.</p>\n'
+            '<p>Ciento diecinueve años después, el número de muertos sigue sin saberse. El gobierno de Pedro Montt '
+            'reconoció 126 muertos y 135 heridos, según el informe que el intendente Carlos Eastman envió en enero de '
+            '1908. Al día siguiente de la matanza, el propio Silva Renard había hablado de unos 140 entre muertos y '
+            'heridos. Hubo testigos que vieron más de 200 cadáveres en la plaza Montt y más de noventa heridos que '
+            'murieron esa misma noche en los hospitales. La memoria obrera, fijada por la <em>Cantata Santa María de '
+            'Iquique</em> de Luis Advis, habla de 3.600. Que el Estado nunca haya contado a sus muertos también es '
+            'parte de esta historia.</p>\n'
+            '<h2>La huelga de los 18 peniques</h2>\n'
+            '<p>El conflicto empezó en el puerto: el 4 de diciembre pararon más de 300 trabajadores del ferrocarril '
+            'salitrero de Iquique, y luego se sumaron los portuarios y otros gremios. El 10 de diciembre se declaró en '
+            'huelga la oficina San Lorenzo, y el movimiento se extendió por la pampa. El 15, unos dos mil obreros '
+            'bajaron a Iquique; en los días siguientes llegaron miles más, muchos con sus familias. Las estimaciones '
+            'de la época hablan de entre 15 mil y 23 mil huelguistas en toda la provincia.</p>\n'
+            '<figure><img src="img/santa-maria-1907-comisaria.jpg" alt="Grupo de trabajadores de las salitreras en la '
+            'primera comisaría de Iquique, 1907"><figcaption>"Grupo de trabajadores de las salitreras en la 1.ª '
+            'comisaría. Conduciendo sus equipajes". Iquique, diciembre de 1907. Memoria Chilena, Biblioteca Nacional '
+            'de Chile.</figcaption></figure>\n'
+            '<p>Leído hoy, el petitorio sorprende por lo moderado. Pedían que se les pagara en dinero de curso legal y '
+            'no en fichas, y libertad de comercio para no depender de las pulperías de las empresas. Pedían '
+            'estabilidad salarial: que el jornal se calculara al equivalente de 18 peniques por peso, en momentos en '
+            'que el peso había caído a cerca de diez peniques y todo subía de precio. Pedían protección en las faenas '
+            'peligrosas y escuelas vespertinas para los obreros pagadas por las empresas. Durante la negociación, el '
+            'comité llegó a proponer un aumento de 60% de los jornales por un mes como salida inmediata.</p>\n'
+            '<p>Nada de eso era, en sí mismo, una revolución. Pero tocaba el corazón del negocio de las salitreras: la '
+            'ganancia que generaba para sus dueños la explotación del trabajo (plusvalía). Con la ficha y la pulpería, '
+            'el patrón recuperaba en la tienda lo que pagaba en salario. Con un peso que se devaluaba mes a mes, la '
+            'crisis se descargaba sobre el obrero. Los pampinos exigían algo muy simple: que el salario no se lo '
+            'comieran ni la inflación ni la pulpería. Los industriales se negaron a negociar bajo la presión de la '
+            'huelga y lo trataron como un "asunto moral". Tenían razón en algo: lo que estaba en juego no era un peso '
+            'más o un peso menos, sino quién mandaba en la pampa.</p>\n'
+            '<h2>Una semicolonia del salitre</h2>\n'
+            '<p>Para entender la masacre hay que saber de quién era el salitre. En 1895, las firmas inglesas '
+            'controlaban el 59% de la propiedad salitrera y los capitales chilenos apenas el 12%. Hacia 1901 los '
+            'ingleses conservaban casi todas sus propiedades y los alemanes ya superaban a los chilenos. Al empresario '
+            'británico John Thomas North lo llamaban el "Rey del Salitre". El Estado chileno dejó la explotación en '
+            'manos privadas, mayoritariamente inglesas, y se quedó con un elevado impuesto a la exportación que '
+            'llenaba las arcas fiscales. La oligarquía vivía de intermediar esa renta.</p>\n'
+            '<figure><img src="img/campamento-salitrero.jpg" alt="Familias obreras frente a las viviendas de un '
+            'campamento salitrero"><figcaption>Familias obreras en un campamento salitrero de la pampa, comienzos del '
+            'siglo XX. Fotografía de archivo.</figcaption></figure>\n'
+            '<p>León Trotsky llamó semicolonias a países como aquel Chile: formalmente independientes, con himno, '
+            'ejército y parlamento propios, pero con la economía subordinada al capital extranjero. En ellos, la '
+            'burguesía nacional no es una fuerza independiente frente al imperialismo, sino su socia menor. Santa '
+            'María lo mostró sin disfraz. Un ejército chileno disparó contra trabajadores chilenos, bolivianos, '
+            'peruanos y argentinos para que siguiera saliendo el salitre que enriquecía a accionistas de Londres y a '
+            'la oligarquía de Santiago.</p>\n'
+            '<h2>El Estado no medió: eligió</h2>\n'
+            '<p>Durante más de un siglo, la versión oficial insistió en el desorden, en los "exaltados" y en un '
+            'supuesto disparo desde la escuela. Los documentos del propio Estado cuentan otra cosa. El gobierno envió '
+            'a Iquique fuertes contingentes del Ejército y la Armada. En un buque desde Valparaíso viajaron el '
+            'intendente Carlos Eastman y el general Silva Renard, jefe de la división, y frente a la escuela se '
+            'instalaron las dos ametralladoras del crucero Esmeralda. El 20 de diciembre, en Buenaventura, la tropa '
+            'disparó contra obreros y hubo muertos y heridos. Esa misma noche, el intendente restringió el tránsito y '
+            'las reuniones.</p>\n'
+            '<p>El 21, Eastman respaldó que el gobierno pagara la mitad del alza que se acordara, pero los '
+            'industriales se negaron a negociar bajo la presión de la huelga. La única salida que se ofreció a los '
+            'obreros fue un arbitraje con una condición: volver primero al trabajo. Los huelguistas rechazaron '
+            'levantar la huelga antes de obtener nada. A las 14:10, Eastman telegrafió al presidente Pedro Montt que '
+            'tomaría "enérgicas medidas". Hacia las 14:00 se había entregado la orden escrita de desalojo; a las '
+            '15:45, según el propio relato de Silva Renard, él ordenó la descarga. El historiador Sergio Grez lo llamó '
+            'una acción de "guerra preventiva" contra los trabajadores: no se los castigó por lo que habían hecho, '
+            'sino por lo que podían llegar a hacer. No los mataron por violentos. Los mataron por no rendirse.</p>\n'
+            '<figure><img style="max-width:440px;display:block;margin:0 auto" src="img/silva-renard.jpg" alt="General '
+            'Roberto Silva Renard"><figcaption>General Roberto Silva Renard, quien ordenó la descarga. Fotografía de '
+            'archivo.</figcaption></figure>\n'
+            '<p>En <em>El Estado y la revolución</em> (1917), Lenin retomó a Engels para recordar que el Estado, en su '
+            'núcleo, son destacamentos especiales de hombres armados, con cárceles y tribunales, al servicio de la '
+            'clase dominante. En la pampa de 1907 no hacía falta la teoría: la demostraron los cruceros en la bahía. '
+            'La Intendencia que ofrecía mediar era la misma que pedía tropas. No hay Estado árbitro entre patrones y '
+            'trabajadores, y el movimiento obrero chileno aprendió esa lección con sangre.</p>\n'
+            '<h2>Lo que faltó</h2>\n'
+            '<p>Nada de esto resta heroísmo a los huelguistas. Se organizaron con una disciplina que asombró a la '
+            'prensa de la época: comités de vigilancia, aseo, víveres y orden, mítines diarios en la plaza Prat y un '
+            'comité elegido que dirigía desde la azotea. Entre sus dirigentes había anarquistas como José Briggs y '
+            'Luis Olea. Resistieron hasta el último minuto sin aceptar una paz que los devolviera derrotados a la '
+            'pampa.</p>\n'
+            '<p>Pero la tradición revolucionaria no rinde homenaje callando las lecciones. La huelga grande de 1907 '
+            'paralizó la principal riqueza del país y, aun así, no tenía una estrategia para enfrentar al Estado que '
+            'iba a aplastarla. Confió en que la justicia de sus demandas y la presión de la multitud bastarían para '
+            'que el gobierno arbitrara a su favor. Como ha sostenido la historiadora Dolores Mujica, el rechazo '
+            'anarquista a la lucha política y a la construcción de un partido dejó a miles de obreros sin dirección '
+            'frente a un enemigo común que sí tenía estrategia, ejército y gobierno.</p>\n'
+            '<p>Una parte del movimiento recogió esa lección. Luis Emilio Recabarren, elegido diputado en 1906, fundó '
+            'en 1912 el Partido Obrero Socialista, antecedente del Partido Comunista. Fue un paso hacia la '
+            'independencia política de la clase trabajadora. La historia posterior traería otra lección amarga.</p>\n'
+            '<p>Con el estalinismo, ese partido terminó subordinado a los frentes populares con la burguesía '
+            '"progresista", y la clase trabajadora volvió a confiar su suerte a un Estado que no era suyo. La '
+            'corriente trotskista chilena nació a comienzos de los años treinta precisamente en esa disputa, contra la '
+            'burocratización del Partido Comunista.</p>\n'
+            '<h2>La venganza que no alcanza</h2>\n'
+            '<p>En 1914, Antonio Ramón Ramón, un anarquista español cuyo hermano Manuel Vaca murió en la escuela, '
+            'apuñaló a Silva Renard y lo hirió gravemente. Una acción movida por una rabia legítima, aunque limitada '
+            'en su objetivo político. En 1911 Trotsky escribió una lectura crítica contra el terrorismo individual. No '
+            'porque los verdugos merezcan piedad, sino porque el atentado reemplaza la acción de las masas, las deja '
+            'como espectadoras y el Estado repone al general caído con otro igual.</p>\n'
+            '<figure><img src="img/antonio-ramon-ramon.jpg" alt="Antonio Ramón Ramón, fotografía policial de frente y '
+            'de perfil"><figcaption>Antonio Ramón Ramón en su ficha policial tras el atentado de 1914. Fotografía de '
+            'archivo.</figcaption></figure>\n'
+            '<p>Silva Renard fue un ejecutor. Detrás de él estaban un ministro del Interior, un presidente, una clase '
+            'y un capital extranjero. La respuesta a Santa María no podía ser la venganza contra un hombre a nivel '
+            'individual, sino la organización de una clase contra otra.</p>\n'
+            '<h2>"Con los chilenos vinimos"</h2>\n'
+            '<p>Los obreros de la pampa eran chilenos, peruanos y bolivianos, y entre ellos también había argentinos y '
+            'europeos. El historiador Iván Ljubetic Vargas relata que el 20 de diciembre los cónsules de Argentina, '
+            'Bolivia y Perú fueron a la escuela, advirtieron a sus connacionales que los militares tenían órdenes de '
+            'disparar y les pidieron retirarse. No se fueron. Según el mismo relato, los bolivianos respondieron: "Con '
+            'los chilenos vinimos, con los chilenos morimos".</p>\n'
+            '<p>Hoy, en la misma ciudad, el gobierno proyecta un centro de retención para facilitar la expulsión de '
+            'migrantes, extiende zanjas en la frontera de Colchane y suma vuelos de expulsión. La clase trabajadora '
+            'del norte siempre fue internacional: la hicieron pampinos chilenos, bolivianos, peruanos, argentinos y '
+            'europeos. Dividirla por pasaporte es una vieja receta patronal que no resiste a nuestra propia historia '
+            'local. Así, el internacionalismo no es una consigna de aniversario, sino la condición necesaria para '
+            'dotar de poder a la organización de obreros sin fronteras y, unidos en fuerza, vencer al enemigo '
+            'común.</p>\n'
+            '<h2>Santa María hoy</h2>\n'
+            '<p>El Estado chileno también aprendió a conmemorar. En el centenario, en 2007, el gobierno decretó duelo '
+            'oficial y el ministro del Interior pidió perdón en Iquique en nombre del Estado. La memoria oficial '
+            'convierte la matanza en una tragedia sin responsables, en un dolor "de todos los chilenos", en una simple '
+            'conmemoración de museo, un hito completamente despolitizado.</p>\n'
+            '<p>Sin embargo, los hechos indican otro escenario. Hubo quienes dispararon, quienes ordenaron y quienes '
+            'se beneficiaron, y ni el perdón ni los hitos de museo cambiaron quién sigue mandando en la pampa.</p>\n'
+            '<p>Las razones de 1907 siguen aquí, hoy modificadas superficialmente en otras formas. Los pampinos pedían '
+            'que la devaluación no se comiera su salario. Este diciembre, el reajuste del sector público quedó en 4,6% '
+            'en dos cuotas, mientras la inflación anual llegó a 4,8% en noviembre. Pedían no ser despedidos sin aviso. '
+            'Este mismo mes, cientos de trabajadores del Estado no saben si tendrán contrato en enero: la ANEF cuenta '
+            'más de 1.500 trabajadores que no tendrán renovaciones. Pedían un salario que alcanzara para vivir. Hoy, '
+            'la mitad de quienes trabajan en Tarapacá gana menos de $622.824 líquidos al mes, y ese salario mediano '
+            'cayó 0,6% real entre 2024 y 2025, según el informe <em>Los verdaderos sueldos de Chile</em> de la '
+            'Fundación SOL.</p>\n'
+            '<p>Pedían escuelas. En Iquique, las docentes y los docentes de los colegios de la Fundación Samca '
+            'Arumanti están en huelga desde el 3 de noviembre contra una sostenedora que vive de fondos públicos. El '
+            'salitre ya no manda en Tarapacá. Mandan el cobre de las transnacionales, el puerto que se quiere entregar '
+            'a un operador único por décadas y una zona franca que alarga los horarios de quienes trabajan en sus '
+            'módulos. Aunque los años se muestren como una distancia importante, nuestras condiciones de trabajo y la '
+            'precariedad siguen la misma lógica. Hoy nos pagan con fichas: sueldos que no alcanzan, contratos '
+            'precarizantes y condiciones de trabajo donde las vacaciones pagadas parecen ser un lujo de pocos.</p>\n'
+            '<h2>Lo que se recuerda el 21</h2>\n'
+            '<p>Recordar Santa María desde la clase trabajadora no es llorar a víctimas sin nombre. Es sacar tres '
+            'conclusiones que los huelguistas pagaron con su vida. La primera: el Estado no es neutral, y ninguna mesa '
+            'de diálogo con quien controla las tropas reemplaza la fuerza organizada de los trabajadores. La segunda: '
+            'la unidad de la clase trabajadora se ubica por encima de las fronteras, no como un simple gesto, sino '
+            'como la única forma de enfrentar a un capital que sí es internacional. La tercera: la combatividad no '
+            'basta sin una dirección revolucionaria y un programa propio, es decir, sin un partido de la clase '
+            'trabajadora independiente de los patrones y de sus gobiernos.</p>\n'
+            '<p>Hoy lunes 21, a las 15:45, se cumplieron 119 años de la primera descarga. ¿Quién decide hoy en '
+            'Tarapacá cuánto vale el trabajo y quién paga la crisis? ¿Qué sindicato, qué asamblea, qué organización de '
+            'esta ciudad está preparando la respuesta? Los huelguistas de 1907 no pudieron contestar esas preguntas a '
+            'tiempo. Nos las dejaron a nosotros como legado del cual debemos hacernos cargo.</p>\n',
+  'autor': 'Redacción La Corriente',
+  'fuentes': [('Sergio Grez Toso, "La guerra preventiva: Escuela Santa María de Iquique. Las razones del poder", '
+               'Revista Mapocho, n.º 50, 2001, pp. 271-280',
+               'https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0043165.pdf'),
+              ('Archivo Nacional de Chile, "Matanza de la Escuela de Santa María de Iquique y sus consecuencias" '
+               '(telegramas de Eastman, informe de Silva Renard e informe oficial de enero de 1908)',
+               'https://www.archivonacional.gob.cl/colecciones/matanza-de-la-escuela-de-santa-maria-de-iquique-en-1907/matanza-de-la-escuela-de-santa'),
+              ('Memoria Chilena, Biblioteca Nacional de Chile, "Masacre de la Escuela Santa María de Iquique"',
+               'https://www.memoriachilena.gob.cl/602/w3-article-3604.html'),
+              ('Memoria Chilena, "Dominio británico sobre el salitre"',
+               'https://www.memoriachilena.gob.cl/602/w3-article-93304.html'),
+              ('Memoria Chilena, "La industria del salitre en Chile (1880-1930)"',
+               'https://www.memoriachilena.gob.cl/602/w3-article-3309.html'),
+              ('Dolores Mujica, Santa María de Iquique. El cuestionamiento a la propiedad privada, Museo Obrero Luis '
+               'Emilio Recabarren, 2007 (8.ª ed., 2013)',
+               'https://www.marxists.org/espanol/tematica/mujer/autores/hart/santa-maria-de-iquique.pdf'),
+              ('Iván Ljubetic Vargas, A 104 años de la masacre de la Escuela Santa María, 2011',
+               'https://www.edicioncero.cl/wp-content/uploads/2011/12/SANTA-MARIA-DE-IQUIQUEm.pdf'),
+              ('Gonzalo Durán y Marco Kremerman, Los verdaderos sueldos de Chile, XIII edición, Fundación SOL, agosto '
+               'de 2026',
+               'https://fundacionsol.cl/cl_luzit_herramientas/static/adjuntos/7744/VS2026(esi2025)%2026082026.pdf'),
+              ('V. I. Lenin, El Estado y la revolución, 1917, capítulo I', ''),
+              ('León Trotsky, "Por qué los marxistas se oponen al terrorismo individual", 1911', ''),
+              ('Cooperativa, "Duelo oficial y actividades en Iquique marcan los 100 años de la Matanza de Santa '
+               'María", 20 de diciembre de 2007',
+               'https://cooperativa.cl/noticias/sociedad/historia/chile/duelo-oficial-y-actividades-en-iquique-marcan-los-100-anos-de-la-matanza/2007-12-20/190825.html'),
+              ('Emol, "IPC de noviembre sube más de lo esperado e inflación anual llega a 4,8%", 7 de diciembre de '
+               '2026',
+               'https://www.emol.com/noticias/Economia/2026/12/07/1219261/ipc-noviembre-2026.html'),
+              ('Radio Nuevo Mundo, "ANEF cifra en 1.550 los despidos en el sector público", diciembre de 2026',
+               'https://radionuevomundo.cl/2026/12/anef-cifra-en-1-550-los-despidos-en-el-sector-publico-miles-de-familias-golpeadas-y-servicios-esenciales-en-riesgo/'),
+              ('Radio Paulina, "Huelga en Samca Arumanti cumple 29 días", 1 de diciembre de 2026',
+               'https://radiopaulina.cl/2026/12/01/huelga-en-samca-arumanti-cumple-29-dias-seremi-de-educacion-envia-supervisores-a-los-tres-colegios'),
+              ('Radio Paulina, "Gobierno proyecta centro de retención de migrantes en Iquique", 4 de diciembre de 2026',
+               'https://radiopaulina.cl/2026/12/04/gobierno-proyecta-centro-de-retencion-de-migrantes-en-iquique-y-anuncia-extension-de-zanjas-fronterizas-en-tarapaca')],
+  'laminas': ['santa-maria-119-ig-1.jpg',
+              'santa-maria-119-ig-2.jpg',
+              'santa-maria-119-ig-3.jpg',
+              'santa-maria-119-ig-4.jpg',
+              'santa-maria-119-ig-5.jpg',
+              'santa-maria-119-ig-6.jpg']},
+ {'slug': 'unap-persecucion-politica',
   'seccion': 'Educación',
   'region': 'Tarapacá',
   'fecha': '21 de diciembre de 2026',
